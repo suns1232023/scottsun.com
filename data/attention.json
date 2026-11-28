@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 1861,
+      "total_views": 1873,
       "unique_views": 385,
-      "total_downloads": 313,
+      "total_downloads": 322,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2074,
+    "reach_events": 2086,
     "engagement_events": 7,
-    "research_action_events": 313,
+    "research_action_events": 322,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,8 +53,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 452,
-        "zenodo_downloads": 60,
+        "zenodo_views": 456,
+        "zenodo_downloads": 61,
         "status": "success"
       },
       "links": {
@@ -74,8 +74,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 452,
-        "zenodo_downloads": 60,
+        "zenodo_views": 456,
+        "zenodo_downloads": 61,
         "status": "success"
       },
       "links": {
@@ -114,8 +114,8 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 452,
-        "zenodo_downloads": 60,
+        "zenodo_views": 456,
+        "zenodo_downloads": 61,
         "status": "success"
       },
       "links": {
@@ -136,7 +136,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 122,
-        "zenodo_downloads": 25,
+        "zenodo_downloads": 26,
         "status": "success"
       },
       "links": {
@@ -154,7 +154,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 103,
-        "zenodo_downloads": 42,
+        "zenodo_downloads": 43,
         "status": "success"
       },
       "links": {
@@ -172,7 +172,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 114,
-        "zenodo_downloads": 22,
+        "zenodo_downloads": 23,
         "status": "success"
       },
       "links": {
@@ -190,7 +190,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 166,
-        "zenodo_downloads": 44,
+        "zenodo_downloads": 47,
         "status": "success"
       },
       "links": {

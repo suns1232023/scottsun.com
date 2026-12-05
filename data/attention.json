@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 2009,
+      "total_views": 2027,
       "unique_views": 385,
-      "total_downloads": 342,
+      "total_downloads": 343,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2222,
+    "reach_events": 2240,
     "engagement_events": 7,
-    "research_action_events": 342,
+    "research_action_events": 343,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,7 +53,7 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 493,
+        "zenodo_views": 498,
         "zenodo_downloads": 66,
         "status": "success"
       },
@@ -74,7 +74,7 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 493,
+        "zenodo_views": 498,
         "zenodo_downloads": 66,
         "status": "success"
       },
@@ -114,7 +114,7 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 493,
+        "zenodo_views": 498,
         "zenodo_downloads": 66,
         "status": "success"
       },
@@ -135,7 +135,7 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 132,
+        "zenodo_views": 133,
         "zenodo_downloads": 28,
         "status": "success"
       },
@@ -171,7 +171,7 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 115,
+        "zenodo_views": 116,
         "zenodo_downloads": 23,
         "status": "success"
       },
@@ -189,8 +189,8 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 175,
-        "zenodo_downloads": 48,
+        "zenodo_views": 176,
+        "zenodo_downloads": 49,
         "status": "success"
       },
       "links": {

@@ -1,7 +1,7 @@
 {
   "_schema_version": "3.0",
-  "updated": "2026-12-14",
-  "last_verified": "2026-12-14",
+  "updated": "2026-12-15",
+  "last_verified": "2026-12-15",
   "github": {
     "totals": {
       "views": 55,
@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 2134,
+      "total_views": 2158,
       "unique_views": 385,
-      "total_downloads": 366,
+      "total_downloads": 407,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2347,
+    "reach_events": 2371,
     "engagement_events": 7,
-    "research_action_events": 366,
+    "research_action_events": 407,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,8 +53,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 525,
-        "zenodo_downloads": 69,
+        "zenodo_views": 526,
+        "zenodo_downloads": 77,
         "status": "success"
       },
       "links": {
@@ -74,8 +74,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 525,
-        "zenodo_downloads": 69,
+        "zenodo_views": 526,
+        "zenodo_downloads": 77,
         "status": "success"
       },
       "links": {
@@ -114,9 +114,9 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 526,
+        "zenodo_downloads": 77,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.21973304",
@@ -135,8 +135,8 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 146,
-        "zenodo_downloads": 32,
+        "zenodo_views": 149,
+        "zenodo_downloads": 34,
         "status": "success"
       },
       "links": {
@@ -154,7 +154,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 114,
-        "zenodo_downloads": 47,
+        "zenodo_downloads": 49,
         "status": "success"
       },
       "links": {
@@ -172,7 +172,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 120,
-        "zenodo_downloads": 26,
+        "zenodo_downloads": 27,
         "status": "success"
       },
       "links": {
@@ -189,8 +189,8 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 194,
-        "zenodo_downloads": 58,
+        "zenodo_views": 197,
+        "zenodo_downloads": 66,
         "status": "success"
       },
       "links": {
@@ -199,6 +199,6 @@
     }
   ],
   "data_quality": {
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-15"
   }
 }

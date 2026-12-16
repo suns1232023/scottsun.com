@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 2158,
+      "total_views": 2215,
       "unique_views": 385,
-      "total_downloads": 407,
+      "total_downloads": 413,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2371,
+    "reach_events": 2428,
     "engagement_events": 7,
-    "research_action_events": 407,
+    "research_action_events": 413,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,9 +53,9 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 542,
+        "zenodo_downloads": 78,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.22139197",
@@ -74,9 +74,9 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 542,
+        "zenodo_downloads": 78,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.21544303",
@@ -114,9 +114,9 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 542,
+        "zenodo_downloads": 78,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.21973304",
@@ -135,9 +135,9 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 154,
+        "zenodo_downloads": 34,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.22019535"
@@ -154,7 +154,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 114,
-        "zenodo_downloads": 49,
+        "zenodo_downloads": 50,
         "status": "success"
       },
       "links": {
@@ -171,9 +171,9 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 121,
+        "zenodo_downloads": 28,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.20792832"
@@ -189,9 +189,9 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 0,
-        "zenodo_downloads": 0,
-        "status": "exception_ReadTimeout"
+        "zenodo_views": 200,
+        "zenodo_downloads": 67,
+        "status": "success"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.20300824"

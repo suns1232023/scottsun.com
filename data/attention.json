@@ -1,7 +1,7 @@
 {
   "_schema_version": "3.0",
-  "updated": "2026-12-20",
-  "last_verified": "2026-12-20",
+  "updated": "2026-12-21",
+  "last_verified": "2026-12-21",
   "github": {
     "totals": {
       "views": 55,
@@ -53,9 +53,9 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 550,
-        "zenodo_downloads": 79,
-        "status": "success"
+        "zenodo_views": 0,
+        "zenodo_downloads": 0,
+        "status": "exception_ReadTimeout"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.22139197",
@@ -74,7 +74,7 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 550,
+        "zenodo_views": 554,
         "zenodo_downloads": 79,
         "status": "success"
       },
@@ -114,7 +114,7 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 550,
+        "zenodo_views": 554,
         "zenodo_downloads": 79,
         "status": "success"
       },
@@ -135,7 +135,7 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 165,
+        "zenodo_views": 166,
         "zenodo_downloads": 36,
         "status": "success"
       },
@@ -153,9 +153,9 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 118,
-        "zenodo_downloads": 50,
-        "status": "success"
+        "zenodo_views": 0,
+        "zenodo_downloads": 0,
+        "status": "exception_ReadTimeout"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.20483898"
@@ -171,9 +171,9 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 124,
-        "zenodo_downloads": 28,
-        "status": "success"
+        "zenodo_views": 0,
+        "zenodo_downloads": 0,
+        "status": "exception_ReadTimeout"
       },
       "links": {
         "zenodo": "https://doi.org/10.5281/zenodo.20792832"
@@ -189,7 +189,7 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 204,
+        "zenodo_views": 205,
         "zenodo_downloads": 68,
         "status": "success"
       },
@@ -199,6 +199,6 @@
     }
   ],
   "data_quality": {
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   }
 }

@@ -1,7 +1,7 @@
 {
   "_schema_version": "3.0",
-  "updated": "2026-12-22",
-  "last_verified": "2026-12-22",
+  "updated": "2026-12-23",
+  "last_verified": "2026-12-23",
   "github": {
     "totals": {
       "views": 55,
@@ -16,7 +16,7 @@
     "totals": {
       "total_views": 2292,
       "unique_views": 385,
-      "total_downloads": 420,
+      "total_downloads": 421,
       "unique_downloads": 84
     }
   },
@@ -39,7 +39,7 @@
   "attention": {
     "reach_events": 2505,
     "engagement_events": 7,
-    "research_action_events": 420,
+    "research_action_events": 421,
     "academic_attention_events": 2
   },
   "publications": [
@@ -172,7 +172,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 124,
-        "zenodo_downloads": 28,
+        "zenodo_downloads": 29,
         "status": "success"
       },
       "links": {
@@ -199,6 +199,6 @@
     }
   ],
   "data_quality": {
-    "last_checked": "2026-12-22"
+    "last_checked": "2026-12-23"
   }
 }

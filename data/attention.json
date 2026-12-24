@@ -1,7 +1,7 @@
 {
   "_schema_version": "3.0",
-  "updated": "2026-12-23",
-  "last_verified": "2026-12-23",
+  "updated": "2026-12-24",
+  "last_verified": "2026-12-24",
   "github": {
     "totals": {
       "views": 55,
@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 2292,
+      "total_views": 2311,
       "unique_views": 385,
-      "total_downloads": 421,
+      "total_downloads": 428,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2505,
+    "reach_events": 2524,
     "engagement_events": 7,
-    "research_action_events": 421,
+    "research_action_events": 428,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,8 +53,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 558,
-        "zenodo_downloads": 79,
+        "zenodo_views": 564,
+        "zenodo_downloads": 81,
         "status": "success"
       },
       "links": {
@@ -74,8 +74,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 558,
-        "zenodo_downloads": 79,
+        "zenodo_views": 564,
+        "zenodo_downloads": 81,
         "status": "success"
       },
       "links": {
@@ -114,8 +114,8 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 558,
-        "zenodo_downloads": 79,
+        "zenodo_views": 564,
+        "zenodo_downloads": 81,
         "status": "success"
       },
       "links": {
@@ -135,8 +135,8 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 167,
-        "zenodo_downloads": 36,
+        "zenodo_views": 168,
+        "zenodo_downloads": 37,
         "status": "success"
       },
       "links": {
@@ -199,6 +199,6 @@
     }
   ],
   "data_quality": {
-    "last_checked": "2026-12-23"
+    "last_checked": "2026-12-24"
   }
 }

@@ -14,9 +14,9 @@
   },
   "zenodo": {
     "totals": {
-      "total_views": 2368,
+      "total_views": 2377,
       "unique_views": 385,
-      "total_downloads": 465,
+      "total_downloads": 487,
       "unique_downloads": 84
     }
   },
@@ -37,9 +37,9 @@
     "_source": "manual_snapshot"
   },
   "attention": {
-    "reach_events": 2581,
+    "reach_events": 2590,
     "engagement_events": 7,
-    "research_action_events": 465,
+    "research_action_events": 487,
     "academic_attention_events": 2
   },
   "publications": [
@@ -53,8 +53,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 576,
-        "zenodo_downloads": 87,
+        "zenodo_views": 578,
+        "zenodo_downloads": 93,
         "status": "success"
       },
       "links": {
@@ -74,8 +74,8 @@
       "status": "computational-audit",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 576,
-        "zenodo_downloads": 87,
+        "zenodo_views": 578,
+        "zenodo_downloads": 93,
         "status": "success"
       },
       "links": {
@@ -114,8 +114,8 @@
       "status": "research-program",
       "evidence_level": "computational-audit",
       "telemetry": {
-        "zenodo_views": 576,
-        "zenodo_downloads": 87,
+        "zenodo_views": 578,
+        "zenodo_downloads": 93,
         "status": "success"
       },
       "links": {
@@ -136,7 +136,7 @@
       "evidence_level": "exploratory",
       "telemetry": {
         "zenodo_views": 177,
-        "zenodo_downloads": 44,
+        "zenodo_downloads": 47,
         "status": "success"
       },
       "links": {
@@ -171,8 +171,8 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 124,
-        "zenodo_downloads": 31,
+        "zenodo_views": 126,
+        "zenodo_downloads": 32,
         "status": "success"
       },
       "links": {
@@ -189,7 +189,7 @@
       "status": "theoretical-framework",
       "evidence_level": "exploratory",
       "telemetry": {
-        "zenodo_views": 218,
+        "zenodo_views": 219,
         "zenodo_downloads": 76,
         "status": "success"
       },
